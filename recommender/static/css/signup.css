@@ -1,0 +1,63 @@
+.custom_class_navbar a {
+  font-size: 1.5rem;
+}
+
+.signup_hero {
+  display: grid;
+  background: linear-gradient(90deg, #86d8b8 0%, #5fc3a7 40%, #2ca58d 100%);
+  place-items: center;
+
+  min-height: 100vh;
+}
+
+.grid--1-col {
+  grid-template-columns: 1fr;
+}
+
+.signup_box_container {
+  margin: auto;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.75);
+  padding: 3rem 6rem;
+  width: 50rem;
+  border-radius: 5%;
+   box-shadow: 11px 11px 20px black;
+}
+
+.form-label {
+  font-size: 1.2rem;
+}
+
+.input-group {
+  height: 3rem;
+}
+
+.btn_custom_signup {
+  font-size: 1.5rem;
+  width: 20rem;
+  margin: 0 auto;
+  background-color: #0f766e;
+  color: white;
+  border-radius: 60px;
+  padding: 0.8rem 0;
+  transition: transform 0.3s ease;
+}
+
+.btn_custom_signup:hover,
+.btn_custom_signup:active {
+  background-color:#158f84;
+  
+  transform: scale(1.05);
+}
+
+.login_text {
+  color: white;
+}
+
+/* .signup_box_custom {
+  width: 100%;
+  position: absolute;
+  top: 20%;
+  left: auto;
+  border-radius: 10px;
+} */

@@ -1,0 +1,68 @@
+{% extends "base.html" %} {% load static %}
+
+<title>{% block title %} Profile {% endblock %}</title>
+
+{% block content %}
+
+<section class="signup_hero grid--1-col">
+   <div class="signup_box_container">
+    <div class="p-5">
+              <h3 class="mb-3 custom_page_h3">
+                <i class="fa-solid fa-user-pen
+                "></i> Edit Profile
+              </h3>
+              <form method="post" id="profileForm">
+                {% csrf_token %}
+               <!--to safe from cross site-->
+                <div class="row g-3">
+
+                  <div class="col-md-12">
+                    <label class="form-label">Full Name</label>
+                    <div class="input-group">
+                      <span class="input-group-text">
+                        <i class="fa-regular fa-user"></i>
+                      </span>
+                      <input
+                        type="text"
+                        name="name"
+                        class="form-control"
+                        placeholder="e.g. Test User"
+                        value="{{full_name}}"
+                         required
+                      />
+                    </div>
+                </div>
+                
+                 <div class="col-md-12">
+                    <label class="form-label">Phone</label>
+                    <div class="input-group">
+                      <span class="input-group-text">
+                        <i class="fa-solid fa-phone"></i>
+                      </span>
+                      <input
+                        type="number"
+                        name="phone"
+                        class="form-control"
+                        placeholder="e.g. 1234"
+                        value="{{profile.phone}}" required
+                      />
+                    </div>
+                </div>
+
+                 <div class="col-md-12">
+                   <span>{{request.user.username}}</span>
+                </div>
+                
+                <button class="btn mt-3 btn_custom_signup" type="submit" id="sigupBtn">
+                  <i class="fa-solid fa-save"></i>
+                  <span>Save Changes</span>
+                </button>
+
+            
+              </form>
+            </div>
+  </div>
+</section>
+  
+
+{% endblock %}

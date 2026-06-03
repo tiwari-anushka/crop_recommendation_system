@@ -1,0 +1,78 @@
+{% extends "base.html" %} {% load static %}
+
+<title>{% block title %} Login {% endblock %}</title>
+
+{% block content %}
+<section class="signup_hero grid--1-col">
+  <div class="signup_box_container">
+    <div class="p-5">
+              <h3 class="mb-3 custom_page_h3">
+                <i class="fa-solid fa-user-lock
+                "></i> Login
+              </h3>
+              <form method="post" id="loginForm">
+                {% csrf_token %}
+               <!--to safe from cross site-->
+                <div class="row g-3">
+
+                  <div class="col-md-12">
+                    <label class="form-label">Email or Username</label>
+                    <div class="input-group">
+                      <span class="input-group-text">
+                        <i class="fa-regular fa-envelope"></i>
+                      </span>
+                      <input
+                        type="email"
+                        name="email"
+                        class="form-control"
+                        placeholder="e.g., abc@ex.com" required
+                      />
+                    </div>
+                </div>
+                <div class="col-md-12">
+                    <label class="form-label">Password<span class="text-muted small">(min 6 chars)</span></label>
+                    <div class="input-group">
+                      <span class="input-group-text">
+                        <i class="fa-solid fa-key"></i>
+                      </span>
+                      <input
+                        type="password"
+                        name="password"
+                        id="pwd1"
+                        class="form-control"
+                        placeholder="e.g., ******" required
+                      />
+                      <button class="btn btn-outline-secondary" type="button" id="togglepwd" title="Show/Hide">
+                        <i class="fa-regular fa-eye"></i>
+                      </button>
+                    </div>
+                </div>
+                
+                <button class="btn mt-3 btn_custom_signup" type="submit" id="sigupBtn">
+                  <span>Login</span>
+                </button>
+
+                <div class="text-center mt-3">
+                  <span class="small login_text">New here?</span>
+                  <a href="{% url 'signup' %}" class="small text-decoration-none ms-1">
+                    <i class="fa-solid fa-right-to-bracket"></i> Sign-up
+                  </a> 
+                </div>
+              </form>
+            </div>
+  </div>
+</section>
+<script>
+  const toggle = (btnId,inpId) => {
+    document.getElementById(btnId).addEventListener('click',function(){
+      const f = document.getElementById(inpId);
+      const icon = this.querySelector('i');
+
+      if(!f) return;
+      f.type = (f.type === 'password') ? 'text' : 'password';
+      icon.classList.toggle('fa-eye'); icon.classList.toggle('fa-eye-slash')
+    });
+  };
+  toggle('togglepwd','pwd1')
+</script>
+{% endblock %}

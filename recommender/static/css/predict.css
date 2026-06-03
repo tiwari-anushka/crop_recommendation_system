@@ -1,0 +1,105 @@
+.page_section {
+  background: linear-gradient(90deg, #86d8b8 0%, #5fc3a7 40%, #2ca58d 100%);
+  min-height: 100vh;
+}
+
+.predict_custom {
+  display: grid;
+  position: absolute;
+  width: 98%;
+  /* background-color: rgba(198, 48, 48, 0.75); */
+  color: white;
+  margin: 9rem 1%;
+  /* justify-content: center; */
+  align-items: center;
+  gap: 10rem;
+}
+
+
+
+.prediction_box {
+  display: grid;
+  background-color: rgba(0, 0, 0, 0.75);
+  color: white;
+  border-radius: 20px;
+  /* gap: 10px; */
+}
+
+.prediction_box_title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2.5rem;
+  border-bottom: white 1px solid;
+}
+
+h3{
+  padding: 0 !important;
+}
+
+.prediction_box_input_field{
+  padding: 2rem 3rem 0 3rem;
+}
+
+.prediction_box_buttons{
+  margin-top: 1.6rem;
+  
+}
+
+.btn_design{
+  font-size: 1.3rem;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  transition: transform 0.3s ease;
+}
+
+.btn_design:hover{
+  transform: scale(1.1);
+}
+
+.prediction_box_result{
+  margin: 0 2.6rem;
+}
+
+.history_input{
+  color: white;
+}
+
+.predict_constraint_box{
+  display: grid;
+ font-size: 1.4rem;
+  gap: 6rem;
+ 
+}
+
+.card-container{
+  border: none;
+  border-radius: 16px;
+   box-shadow: 2px 8px 15px black;
+   background-color: rgba(0, 0, 0, 0.75);
+}
+
+.card-content{
+  font-size: 1.4rem;
+  
+  color: white;
+  border-radius: 17px;
+  /* margin-bottom: 1.2rem; */
+}
+
+.card-heads{
+  font-size: 1.75rem;
+}
+
+.grid--2-col {
+  grid-template-columns: 3fr 1fr;
+}
+.grid--4-row {
+  grid-template-rows: 5rem 25rem 7rem;
+}
+.grid--2-row {
+   grid-template-rows: 17rem 10rem;
+}
+
+
+

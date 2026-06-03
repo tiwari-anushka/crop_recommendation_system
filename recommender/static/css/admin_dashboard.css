@@ -1,0 +1,13 @@
+.heading{
+ margin-top: 3rem;
+}
+
+
+
+.dashboard_container{
+  width: 110rem;
+  margin: 3rem auto;
+  background-color:  rgba(0, 0, 0, 0.75);
+  padding: 2rem;
+  border-radius: 1.5rem;
+}

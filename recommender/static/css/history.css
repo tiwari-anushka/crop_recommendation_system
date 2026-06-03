@@ -1,0 +1,32 @@
+.history_hero_section{
+  padding-top: 8rem;
+ background: linear-gradient(90deg, #86d8b8 0%, #5fc3a7 40%, #2ca58d 100%);
+  min-height: 100vh;
+}
+
+/* .table_container{
+  background-color: antiquewhite;
+} */
+h3{
+  padding-bottom: 1rem;
+  font-size: 2.1rem;
+}
+
+.table_inner{
+  margin: 0 auto;
+  width: 90%;
+  font-size: 1.3rem;
+   
+}
+
+table{
+  border-color: separate;
+  border-radius: 23px;
+  overflow: hidden;
+}
+
+.table_body tr td{
+  background-color: rgba(0, 0, 0, 0.75);
+  color: white;
+  border: none;
+}
