@@ -78,6 +78,3 @@ The platform is built using a modern, robust tech stack combining Python-based m
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
